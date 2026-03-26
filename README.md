@@ -53,15 +53,18 @@ Siga os passos abaixo para rodar o aplicativo na sua máquina:
 
 2. Clone este repositório:
    ```bash
-   git clone (https://github.com/FeVenttura/app-produtos-flutter-fernando.git)
+   git clone https://github.com/FeVenttura/app-produtos-flutter-fernando.git
 
 3. Acesse a pasta do projeto:
+    ```bash
     cd app-produtos-flutter-seunome
 
-4. Baixe as dependências 
+4. Baixe as dependências:
+    ```bash
     flutter pub get
 
-5. Execute o app
+5. Execute o app:
+    ```bash
     flutter run
 
 Obrigado!
