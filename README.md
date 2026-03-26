@@ -53,7 +53,7 @@ Siga os passos abaixo para rodar o aplicativo na sua máquina:
 
 2. Clone este repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/app-produtos-flutter-seunome.git](https://github.com/SEU_USUARIO/app-produtos-flutter-seunome.git)
+   git clone (https://github.com/FeVenttura/app-produtos-flutter-fernando.git)
 
 3. Acesse a pasta do projeto:
     cd app-produtos-flutter-seunome
